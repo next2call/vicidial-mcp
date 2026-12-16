@@ -1,0 +1,23 @@
+{
+  "name": "vicidial-mcp",
+  "version": "1.0.0",
+  "description": "Open-source MCP server and web chat for administering VICIdial in plain language",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "scripts": {
+    "start:mcp": "node server.js",
+    "start:ui": "node web.js"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.121",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@openai/agents": "^0.23.2",
+    "@openai/agents-extensions": "^0.23.2",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0",
+    "zod": "^4.6.7"
+  }
+}
