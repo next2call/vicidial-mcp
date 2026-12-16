@@ -38,9 +38,11 @@ Testing on other VICIdial versions is very welcome: please open an issue with wh
 Throughout this document, `MCP_SERVER_IP` is the Ubuntu server and `VICIDIAL_SERVER_IP` is the VICIdial server. Passwords are shown as `xxx`.
 
 ---
-https://next2call.com/assets/img/img2.jpeg
-https://next2call.com/assets/img/img1.jpeg
-https://next2call.com/assets/img/img3.jpeg
+<p align="center">
+  <img src="https://next2call.com/assets/img/img2.jpeg" width="32%" alt="Screenshot 1">
+  <img src="https://next2call.com/assets/img/img1.jpeg" width="32%" alt="Screenshot 2">
+  <img src="https://next2call.com/assets/img/img3.jpeg" width="32%" alt="Screenshot 3">
+</p>
 ---
 
 ## 1. Architecture
